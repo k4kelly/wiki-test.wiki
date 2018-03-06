@@ -15,3 +15,6 @@
 * [documentation.onfido.com](https://documentation.onfido.com/)
 * [netverify](https://github.com/Jumio/implementation-guides/blob/master/netverify/netverify-retrieval-api.md)
 * [VIXVerify](https://vixverify.atlassian.net/wiki/spaces/GREEN/overview)
+
+## Comparison:
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1YrhwnK-Yh5C0WJKtgLTGDWtnsgnCGacWi2xTnMZKQYs/edit?ts=5a9ef056#gid=0)
