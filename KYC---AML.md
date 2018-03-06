@@ -5,6 +5,7 @@
 ### UK
 * [ICAEW](https://www.icaew.com/en/technical/legal-and-regulatory/money-laundering/uk-law-and-guidance)
 * [FCA Handbook](https://www.handbook.fca.org.uk/handbook/document/fc/FC1_FCA_20160703.pdf)
+* [Trust or Company Service Providers](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/628703/Trust_or_Company_Service_Provider_Guidance_.pdf)
 
 ### EU
 * [Sanctioned Countries](https://ec.europa.eu/transparency/regdoc/rep/3/2016/EN/3-2016-4180-EN-F1-1-ANNEX-1.PDF)
