@@ -1,6 +1,14 @@
 # Know Your Customer (KYC) / Anti-Money Laundering (AML)
 ## Regulators
-## Regulations
+
+## Guides
+### UK
+* [ICAEW](https://www.icaew.com/en/technical/legal-and-regulatory/money-laundering/uk-law-and-guidance)
+* [FCA Handbook](https://www.handbook.fca.org.uk/handbook/document/fc/FC1_FCA_20160703.pdf)
+
+### EU
+* [Sanctioned Countries](https://ec.europa.eu/transparency/regdoc/rep/3/2016/EN/3-2016-4180-EN-F1-1-ANNEX-1.PDF)
+
 ## Providers
 * [docs.iddataweb.com](https://docs.iddataweb.com/)
 * [documentation.onfido.com](https://documentation.onfido.com/)
